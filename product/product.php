@@ -36,8 +36,8 @@ class Product {
 
 
 $p1 = new Product("Phone", 1000, "iphone", "image/Apple-IPhone.jpeg", "Smart phone", 10, 5);
-$p2 = new Product("Laptop", 2000, "HP", "image/headphones.jpeg", "Powerful laptop", 15, 20);
-$p3 = new Product("Headphones", 300, "Sony", "image/laptop-hp.jpeg", "Noise cancelling", 5); 
+$p2 = new Product("Laptop", 2000, "HP", "image/laptop-hps.jpeg", "Powerful laptop", 15, 20);
+$p3 = new Product("Headphones", 300, "Sony", "image/headphones.jpeg", "Noise cancelling", 5); 
 
 $products = [$p1, $p2, $p3];
 
